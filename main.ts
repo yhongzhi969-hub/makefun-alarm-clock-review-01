@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Funniest One-Line Alarm Clock Review.
+// Funniest One-Line Alarm Clock Review: five stars, fear included.
 // Writes the entry (one line, at most 140 characters) to
 // /output/entry.txt, or $MAKEFUN_OUTPUT_DIR/entry.txt when set.
 const review: string =
